@@ -1,0 +1,77 @@
+.spacer-header {
+  height: 72px;
+}
+
+.logo-placeholder {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  border: 2px dashed #cbd5e1;
+  font-size: 0.65rem;
+  color: #64748b;
+  background-color: #f8fafc;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.logo-poupia {
+  height: 40px;
+}
+
+body {
+  background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+}
+
+.saldo-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.saldo-card p {
+  margin-bottom: 0.2rem;
+}
+
+.saldo-negativo {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.bg-soft-primary {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  color: #1d4ed8 !important;
+}
+
+.grafico-placeholder {
+  min-height: 120px;
+  border-radius: 1rem;
+  border: 2px dashed #cbd5e1;
+  font-size: 0.75rem;
+  color: #6b7280;
+  padding: 0.75rem;
+  background-color: #f8fafc;
+}
+
+.historico-lista .list-group-item {
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.historico-lista .list-group-item:last-child {
+  border-bottom: none;
+}
+
+.ilustracao-placeholder {
+  min-height: 120px;
+  border-radius: 1rem;
+  border: 2px dashed #e5e7eb;
+  background-color: #f9fafb;
+  font-size: 0.75rem;
+  color: #6b7280;
+  padding: 0.75rem;
+}
+
+@media (max-width: 767.98px) {
+  .spacer-header {
+    height: 64px;
+  }
+}
